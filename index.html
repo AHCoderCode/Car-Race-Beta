@@ -2087,7 +2087,7 @@ if("serviceWorker" in navigator){
 
     html=html.replace(
       "</body>",
-      "<script>"+registration.replace(/<\/script>/g,"<\\/script>")+"</script>\n</body>"
+      "<script>"+registration.replace(/<\/script>/g,"<\\/script>")+"<" + "/script>\n</body>"
     );
 
     zip.file("index.html",html);
